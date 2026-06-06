@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventário Arcano de Valdrik</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>⚔️ Inventário Arcano de Valdrik</h1>
+
+        <div id="painelJanela">
+            Largura: 0px | Altura: 0px
+        </div>
+    </header>
+
+    <section class="painel-controle">
+
+        <form id="formItem">
+
+            <input
+                type="text"
+                id="nome"
+                placeholder="Nome do Item"
+                required
+            >
+
+            <input
+                type="number"
+                id="preco"
+                placeholder="Preço"
+                required
+            >
+
+            <input
+                type="text"
+                id="categoria"
+                placeholder="Categoria"
+                required
+            >
+
+            <input
+                type="number"
+                id="quantidade"
+                placeholder="Quantidade"
+                required
+            >
+
+            <input
+                type="text"
+                id="imagem"
+                placeholder="Imagem (ex: 6.jpg)"
+                required
+            >
+
+            <button type="submit">
+                Comprar e Guardar
+            </button>
+
+        </form>
+
+        <div class="acoes">
+
+            <button id="btnDesconto">
+                ✨ Desconto Arcano (-10%)
+            </button>
+
+            <button id="btnFiltro">
+                🧪 Mostrar Apenas Poções
+            </button>
+
+            <button id="btnOuro">
+                💰 Contar Ouro
+            </button>
+
+            <button id="btnReset">
+                🔄 Restaurar Inventário
+            </button>
+
+        </div>
+
+        <div id="resultado"></div>
+
+    </section>
+
+    <main id="inventarioContainer"></main>
+
+    <script src="script.js"></script>
+</body>
+</html>
